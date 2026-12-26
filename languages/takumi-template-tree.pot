@@ -1,0 +1,513 @@
+# Copyright (C) 2026 Yoshiro Moriyama (Takumi Web Services)
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-25T21:54:53+00:00\n"
+"Project-Id-Version: Takumi Template Tree 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/takumi-template-tree\n"
+"X-Domain: takumi-template-tree\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: takumi-template-tree.php:3
+#: includes/class-tktemplatetree-settings.php:26
+#: includes/class-tktemplatetree-settings.php:27
+#: includes/class-tktemplatetree-settings.php:100
+msgid "Takumi Template Tree"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: takumi-template-tree.php:4
+msgid "https://github.com/moriyama-dev/takumi-template-tree"
+msgstr ""
+
+#. Description of the plugin
+#: takumi-template-tree.php:5
+msgid "Shows which files built the page you are looking at, as a tree: the template WordPress chose, every template part, every file pulled in with include or require, and the ones that were skipped this time."
+msgstr ""
+
+#. Author of the plugin
+#: takumi-template-tree.php:9
+msgid "Yoshiro Moriyama (Takumi Web Services)"
+msgstr ""
+
+#. Author URI of the plugin
+#: takumi-template-tree.php:10
+msgid "https://takumi.ca"
+msgstr ""
+
+#: includes/class-tktemplatetree-feedback.php:34
+msgid "What happened?"
+msgstr ""
+
+#: includes/class-tktemplatetree-feedback.php:37
+msgid "What did you expect?"
+msgstr ""
+
+#: includes/class-tktemplatetree-feedback.php:40
+#: includes/class-tktemplatetree-feedback.php:56
+msgid "Environment"
+msgstr ""
+
+#: includes/class-tktemplatetree-feedback.php:50
+msgid "What would you like Takumi Template Tree to do?"
+msgstr ""
+
+#: includes/class-tktemplatetree-feedback.php:53
+msgid "Why would it help?"
+msgstr ""
+
+#: includes/class-tktemplatetree-feedback.php:81
+msgid "Theme type"
+msgstr ""
+
+#: includes/class-tktemplatetree-feedback.php:82
+msgid "Language"
+msgstr ""
+
+#: includes/class-tktemplatetree-feedback.php:83
+msgid "Time"
+msgstr ""
+
+#: includes/class-tktemplatetree-settings.php:38
+msgid "Roles that can see the template tree."
+msgstr ""
+
+#. translators: %s: name of a filter, tktemplatetree_capability
+#: includes/class-tktemplatetree-settings.php:106
+#, php-format
+msgid "Code on this site decides who can see the tree, with the filter %s. The choice below is not used while it does."
+msgstr ""
+
+#: includes/class-tktemplatetree-settings.php:116
+#: includes/class-tktemplatetree-settings.php:119
+msgid "Who can see the template tree"
+msgstr ""
+
+#: includes/class-tktemplatetree-settings.php:126
+msgid "The tree shows file names and lines from the source of the theme. Choose only roles you trust with that. Visitors who are not logged in never see it."
+msgstr ""
+
+#: includes/class-tktemplatetree-settings.php:127
+msgid "Administrators can always come back to this screen, even when their own role is not ticked."
+msgstr ""
+
+#: includes/class-tktemplatetree-settings.php:129
+msgid "Super admins of the network always see the tree."
+msgstr ""
+
+#: includes/class-tktemplatetree-settings.php:142
+#: includes/class-tktemplatetree-toolbar.php:280
+#: takumi-template-tree.php:154
+msgid "Report a problem"
+msgstr ""
+
+#: includes/class-tktemplatetree-settings.php:143
+#: includes/class-tktemplatetree-toolbar.php:281
+#: takumi-template-tree.php:155
+msgid "Send a request"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:73
+#: includes/class-tktemplatetree-toolbar.php:100
+#: includes/class-tktemplatetree-toolbar.php:223
+msgid "Show the template tree"
+msgstr ""
+
+#. translators: %s: path of a template file, for example themes/my-theme/single.php
+#: includes/class-tktemplatetree-toolbar.php:83
+#, php-format
+msgid "Template: %s"
+msgstr ""
+
+#. translators: %s: name of the active theme
+#: includes/class-tktemplatetree-toolbar.php:92
+#: includes/class-tktemplatetree-toolbar.php:199
+#, php-format
+msgid "Theme: %s"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:110
+msgid "Choose who can see this"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:127
+msgid "No template"
+msgstr ""
+
+#. translators: 1: name of the active (child) theme, 2: name of its parent theme
+#: includes/class-tktemplatetree-toolbar.php:158
+#, php-format
+msgid "%1$s (child of %2$s)"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:222
+msgid "Template tree"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:224
+msgid "Close"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:225
+msgid "Resize the panel"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:226
+msgid "Map"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:227
+msgid "Folders"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:228
+msgid "View"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:229
+msgid "Not loaded"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:230
+msgid "Plugin files"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:231
+#: includes/class-tktemplatetree-toolbar.php:242
+msgid "Theme setup"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:232
+msgid "Filter by file name"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:233
+msgid "No file matches the filter."
+msgstr ""
+
+#. translators: %d: number of files
+#: includes/class-tktemplatetree-toolbar.php:235
+#, php-format
+msgid "Files loaded: %d"
+msgstr ""
+
+#. translators: %d: number of files
+#: includes/class-tktemplatetree-toolbar.php:237
+#, php-format
+msgid "Not loaded: %d"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:238
+msgid "WordPress looked for"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:239
+msgid "chosen"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:240
+msgid "None of these was used: a plugin or the theme supplied its own template."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:241
+msgid "This page"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:243
+msgid "Loaded before the template: functions.php and the files it brings in."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:244
+msgid "Expand"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:245
+msgid "Collapse"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:246
+msgid "Select a file to see how it was loaded."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:247
+msgid "Path"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:248
+msgid "Copy"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:249
+msgid "Copied"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:250
+msgid "Belongs to"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:251
+msgid "Loaded by"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:252
+msgid "Referred to by"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:253
+msgid "Call found in"
+msgstr ""
+
+#. translators: %d: line number in a file
+#: includes/class-tktemplatetree-toolbar.php:255
+#, php-format
+msgid "line %d"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:256
+msgid "Loaded with"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:257
+msgid "Written as"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:258
+msgid "Condition"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:259
+msgid "else branch of"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:260
+msgid "Inside a loop"
+msgstr ""
+
+#. translators: %s: name of a PHP function, for example my_theme_setup()
+#: includes/class-tktemplatetree-toolbar.php:262
+#, php-format
+msgid "Inside %s"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:263
+msgid "Status"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:264
+msgid "Loaded"
+msgstr ""
+
+#. translators: %d: number of times a file was loaded
+#: includes/class-tktemplatetree-toolbar.php:266
+#, php-format
+msgid "Loaded %d times"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:267
+msgid "Not loaded on this page"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:268
+msgid "File not found"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:269
+msgid "Nothing was found for this call"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:270
+msgid "The part shown as * is decided while the page is built."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:271
+msgid "Placed here because it was included while this file was running. The source does not show which line did it."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:272
+msgid "Edit in the Site Editor"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:273
+msgid "Edit this pattern"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:274
+msgid "Edited in the Site Editor. The copy in the database is used."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:275
+msgid "Replaces"
+msgstr ""
+
+#. translators: %d: number of places a file was loaded from
+#: includes/class-tktemplatetree-toolbar.php:277
+#, php-format
+msgid "Loaded from %d places"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:278
+msgid "WordPress did not load a template for this page."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:279
+msgid "The tree could not be built for this page."
+msgstr ""
+
+#. translators: %s: a number of milliseconds, for example 1.8
+#: includes/class-tktemplatetree-toolbar.php:283
+#, php-format
+msgid "Built in %s ms"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:284
+msgid "Some details left out"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:285
+msgid "Every loaded file is in the tree. Reading the theme's source was stopped to keep the page fast, so some line numbers, conditions and files that were not loaded are missing."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:286
+msgid "What was read is kept. Load the page again to read the rest."
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:287
+msgid "Legend"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:288
+msgid "Behind a condition"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:289
+msgid "Loaded more than once"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:290
+msgid "Show in the map"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:291
+msgid "Expand all"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:292
+msgid "Collapse all"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:293
+msgid "Details"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:294
+msgid "Back to the tree"
+msgstr ""
+
+#. translators: %d: number of files inside a collapsed part of the tree
+#: includes/class-tktemplatetree-toolbar.php:296
+#, php-format
+msgid "Expand (%d inside)"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:298
+msgid "Template"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:299
+msgid "Header"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:300
+msgid "Footer"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:301
+msgid "Sidebar"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:302
+msgid "Template part"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:303
+msgid "Comments template"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:304
+msgid "Search form"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:305
+msgid "Included file"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:306
+msgid "Theme functions"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:307
+msgid "Block template"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:308
+msgid "Block template part"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:309
+msgid "Pattern"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:310
+msgid "Synced pattern"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:313
+msgid "Theme"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:314
+msgid "Child theme"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:315
+msgid "Parent theme"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:316
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:317
+msgid "Must-use plugin"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:318
+msgid "WordPress"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:319
+msgid "Database"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:320
+msgid "wp-content"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:321
+msgid "Outside WordPress"
+msgstr ""
+
+#: includes/class-tktemplatetree-toolbar.php:322
+msgid "Registered in code"
+msgstr ""
+
+#: takumi-template-tree.php:134
+msgid "Settings"
+msgstr ""
