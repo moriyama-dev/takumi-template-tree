@@ -9,6 +9,7 @@
 #   bin/dev-site.sh ui       run only the panel's tests, in headless Chromium (needs "npm install")
 #   bin/dev-site.sh check    Plugin Check and debug.log
 #   bin/dev-site.sh pot      regenerate languages/takumi-template-tree.pot
+#   bin/dev-site.sh shots    take the WordPress.org screenshots; changes the site's content, so "down" afterwards
 #   bin/dev-site.sh wp ...   run a WP-CLI command against the site
 #   bin/dev-site.sh status   show the containers, volumes and network this script created
 #   bin/dev-site.sh down     remove the containers, volumes and network (images are kept)
@@ -358,6 +359,20 @@ cmd_pot() {
 	log "Wrote languages/${SLUG}.pot ($(grep -c '^msgid ' "${ROOT}/languages/${SLUG}.pot") entries)"
 }
 
+# The pictures for the WordPress.org page, written to docs/wporg/.
+cmd_shots() {
+	require_site
+	[[ -d "${ROOT}/node_modules/playwright-core" ]] || die "run \"npm install\" in ${ROOT} first"
+	deploy
+	wp_cli theme is-installed twentytwentyone || wp_cli theme install twentytwentyone >/dev/null
+	push_dir "${ROOT}/bin/screenshots/riverside" "${DOCROOT}/wp-content/themes/riverside"
+	wp_cli eval-file - < "${ROOT}/bin/screenshots/seed.php"
+	TTT_URL="${URL}" \
+	TTT_ADMIN_PASSWORD="$(secret admin-password)" \
+	TTT_WP="${BASH_SOURCE[0]}" \
+		node "${ROOT}/bin/screenshots/shoot.mjs"
+}
+
 cmd_status() {
 	docker ps -a "${MINE[@]}" --format 'table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}'
 	docker volume ls "${MINE[@]}" --format '{{.Name}}'
@@ -383,9 +398,10 @@ case "${1:-}" in
 	ui) deploy; cmd_ui ;;
 	check) cmd_check ;;
 	pot) cmd_pot ;;
+	shots) cmd_shots ;;
 	wp) shift; wp_cli "$@" ;;
 	status) cmd_status ;;
 	down) cmd_down ;;
 	clean) cmd_down; rm -rf "${STATE}"; log "Removed ${STATE}" ;;
-	*) sed -n '3,16p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; exit 2 ;;
+	*) sed -n '3,17p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; exit 2 ;;
 esac

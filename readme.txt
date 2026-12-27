@@ -94,6 +94,14 @@ It shows the templates plugins load while the page is being built - files that p
 
 Yes. The tree shows the block template, its template parts and patterns, and which of them were edited in the Site Editor.
 
+== Screenshots ==
+
+1. The map: `single.php` on the left, the files it loads to the right. Green is the child theme, blue its parent; the file selected here is loaded three times, by a loop.
+2. A file that was not loaded, and the condition that kept it out. The part in red is asked for, but the file does not exist.
+3. The same page in the Folders view: the files by where they live on disk.
+4. A block theme, with the system set to dark. The footer was edited in the Site Editor, so it comes from the database.
+5. Settings: which roles can see the tree.
+
 == Changelog ==
 
 = 0.1.0 =
