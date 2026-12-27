@@ -1041,8 +1041,11 @@
 
 .act {
 	display: inline-block;
-	margin-top: 12px;
 	color: var(--accent);
+}
+
+.side .act {
+	margin-top: 12px;
 }
 
 /* -------------------------------------------------------------------- foot */
